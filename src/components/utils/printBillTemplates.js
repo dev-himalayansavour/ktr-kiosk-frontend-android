@@ -175,13 +175,13 @@ export const generateRestaruentBill = (
           font-size: 11px;
           line-height: 1.5;
           margin: 0;
-          padding: 16px;
+          padding: 0;
         }
         .page {
-          width: 90mm;
+          width: 74mm;
           margin: 0 auto;
-          padding: 22px 26px 26px;
-         /* border: 2px solid #000;   Note :  outer boder command*/   
+          padding: 10px 4px 18px 4px;
+         /* border: 2px solid #000;   Note :  outer boder command*/
         }
         .center { text-align: center; }
 
@@ -517,7 +517,7 @@ export const generateFoodKOT = (orderId, kot_code, KDSInvoiceId, orderDetails) =
         <div class="center">
           <div class="restaurant-name">Karnataka Tiffin Room (Versova)</div>
           <div class="logo-wrapper">
-           
+
           </div>
         </div>
 
@@ -697,7 +697,7 @@ export const generateCoffeeKOT = (orderId, kot_code, KDSInvoiceId, orderDetails)
 
         <div class="kot-box-wrapper">
           <div class="kot-box">
-           <center> 
+           <center>
             <div class="token-no">
               <img class="kot-logo" src="/Bill-KTR-logo.png" alt="KTR Logo" />
               <span class="token-number">${kot_code.slice(4)}</span>
@@ -753,7 +753,7 @@ export const generateCoffeeKOT = (orderId, kot_code, KDSInvoiceId, orderDetails)
  * Navigation-based print helper for kiosk mode
  * This function initiates the print sequence by navigating to the first print page
  * Each print page will auto-print and navigate to the next in the queue
- * 
+ *
  * @param {Function} navigate - React Router navigate function
  * @param {string} orderId - Order ID
  * @param {string} kot_code - KOT code
