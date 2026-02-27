@@ -103,6 +103,7 @@ function buildBillEscPos(orderId, kot_code, KDSInvoiceId, orderDetails, orderTyp
   let r = '';
 
   r += CMD.INIT;
+  r += CMD.BOLD_ON; // Global bold — makes all text print darker
 
   // ---- HEADER ----
   r += CMD.ALIGN_CENTER;
@@ -200,12 +201,11 @@ function buildFoodKOTEscPos(orderId, kot_code, KDSInvoiceId, orderDetails) {
   let r = '';
 
   r += CMD.INIT;
+  r += CMD.BOLD_ON; // Global bold — makes all text print darker
 
   // ---- HEADER ----
   r += CMD.ALIGN_CENTER;
-  r += CMD.BOLD_ON;
   r += 'Karnataka Tiffin Room (Versova)\n';
-  r += CMD.BOLD_OFF;
   r += '*** FOOD KOT ***\n';
   r += '----------------------------------------\n';
 
@@ -265,12 +265,11 @@ function buildCoffeeKOTEscPos(orderId, kot_code, KDSInvoiceId, orderDetails) {
   let r = '';
 
   r += CMD.INIT;
+  r += CMD.BOLD_ON; // Global bold — makes all text print darker
 
   // ---- HEADER ----
   r += CMD.ALIGN_CENTER;
-  r += CMD.BOLD_ON;
   r += 'Karnataka Tiffin Room (Versova)\n';
-  r += CMD.BOLD_OFF;
   r += '*** COFFEE KOT ***\n';
   r += '--- COFFEE COUNTER ---\n';
   r += '----------------------------------------\n';
