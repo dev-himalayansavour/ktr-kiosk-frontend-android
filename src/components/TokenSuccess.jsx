@@ -31,7 +31,7 @@ const TokenSuccess = ({
     if (!printError && isPrintSuccess) {
       const timer = setTimeout(() => {
         navigate('/');
-      }, 25000); // 25 seconds
+      }, 3000); // 3 seconds after printing is done
 
       return () => clearTimeout(timer);
     }
